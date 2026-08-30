@@ -1,0 +1,3 @@
+STATUS: UP
+VERSION: 3.0.0
+MESSAGE: All systems operational! This is the latest version.
